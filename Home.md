@@ -3,9 +3,7 @@
 
 ## Artefatos:
 
-### Gráficos, planilhas, métricas e outros dados gerenciais do projeto: [Link para o Drive](https://docs.google.com/spreadsheets/d/1hxRLzWMKD_lxcXDeb5ldYv9Kmx0sQuN_R3xS3S9nrlM/edit#gid=546608561)
-
-### Análise de riscos, burndown charts e cronograma: [Link para o Drive](https://docs.google.com/spreadsheets/d/1NMWX-2OSJnNuBUF9uPyhGDky8heR9BBMMVY8izt2Y-s/edit#gid=0)
+### Gráficos, planilhas, métricas e outros dados gerenciais do projeto: [Link para a pasta do Drive](https://drive.google.com/drive/folders/1iDqyAN6QgyUywcPFV5EONM0uC0E941fX)
 
 ***
 
